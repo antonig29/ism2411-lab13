@@ -26,3 +26,22 @@ big_south = df[(df['region'] == 'South') & (df['revenue'] > 1000)]
 print(len(big_south))
 print(big_south.head())
 
+#Exercise 5:A new column
+
+df['per_unit'] = df['revenue'] / df['quantity']
+print(df.head())
+print(df['per_unit'].mean())
+
+#Exercise 6: Unique values
+
+print(df['region'].unique())
+print(df['region'].value_counts())
+
+#Exercise 7:Select columns
+
+subset = df[['region', 'product', 'revenue']]
+print(subset.shape)
+
+#Exercise 8: Save
+
+df.to_csv('data/explored.csv', index=False)
