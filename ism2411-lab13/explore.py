@@ -1,3 +1,12 @@
+#Reflection
+#1) A boolean filter checks whether a condition is true or false for each row.
+#2) single brackets give u a single column of values and the double brackets give you a data table.
+#3) Pandas lets you do the same thing with new data on excel you would have to put the formula everytime but on pandas you just change the file and run it again.
+
+
+
+
+
 #Exercise 1:Load it
 
 import pandas as pd
